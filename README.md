@@ -149,9 +149,8 @@ The map below is **interactive**: these are the 55 municipalities from my MSc re
 5. 🔨 Pushed 1 commit to [gabrielSallesSi/sojapredict-atlas](https://github.com/gabrielSallesSi/sojapredict-atlas) <sub>· Nov 10, 2026</sub>
 6. 🔨 Pushed 1 commit to [gabrielSallesSi/dewlune](https://github.com/gabrielSallesSi/dewlune) <sub>· Nov 7, 2026</sub>
 7. 🔨 Pushed 1 commit to [gabrielSallesSi/tamarack-shopify-theme](https://github.com/gabrielSallesSi/tamarack-shopify-theme) <sub>· Nov 4, 2026</sub>
-8. 🔀 Opened a pull request in [gabrielSallesSi/tamarack-shopify-theme](https://github.com/gabrielSallesSi/tamarack-shopify-theme) <sub>· Nov 4, 2026</sub>
 
-<sub>Last updated: Dec 4, 2026</sub>
+<sub>Last updated: Dec 5, 2026</sub>
 <!--END_SECTION:activity-->
 
 </details>
