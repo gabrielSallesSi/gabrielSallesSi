@@ -150,7 +150,7 @@ The map below is **interactive**: these are the 55 municipalities from my MSc re
 6. 🏷️ Released v1.0.0 of [gabrielSallesSi/SojaSa](https://github.com/gabrielSallesSi/SojaSa) <sub>· Nov 15, 2026</sub>
 7. 🔨 Pushed 1 commit to [gabrielSallesSi/sojapredict-atlas](https://github.com/gabrielSallesSi/sojapredict-atlas) <sub>· Nov 10, 2026</sub>
 
-<sub>Last updated: Dec 8, 2026</sub>
+<sub>Last updated: Dec 9, 2026</sub>
 <!--END_SECTION:activity-->
 
 </details>
