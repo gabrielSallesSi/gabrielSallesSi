@@ -144,12 +144,8 @@ The map below is **interactive**: these are the 55 municipalities from my MSc re
 <!--START_SECTION:activity-->
 1. 🔨 Pushed 1 commit to [gabrielSallesSi/SojaSa](https://github.com/gabrielSallesSi/SojaSa) <sub>· Dec 7, 2026</sub>
 2. 🔀 Opened a pull request in [gabrielSallesSi/SojaSa](https://github.com/gabrielSallesSi/SojaSa) <sub>· Dec 7, 2026</sub>
-3. 🔨 Pushed 1 commit to [gabrielSallesSi/SojaSa](https://github.com/gabrielSallesSi/SojaSa) <sub>· Nov 15, 2026</sub>
-4. 🏷️ Released v1.0.1 of [gabrielSallesSi/SojaSa](https://github.com/gabrielSallesSi/SojaSa) <sub>· Nov 15, 2026</sub>
-5. ⭐ Starred [gabrielSallesSi/SojaSa](https://github.com/gabrielSallesSi/SojaSa) <sub>· Nov 15, 2026</sub>
-6. 🏷️ Released v1.0.0 of [gabrielSallesSi/SojaSa](https://github.com/gabrielSallesSi/SojaSa) <sub>· Nov 15, 2026</sub>
 
-<sub>Last updated: Dec 15, 2026</sub>
+<sub>Last updated: Dec 16, 2026</sub>
 <!--END_SECTION:activity-->
 
 </details>
